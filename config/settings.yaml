@@ -1,0 +1,21 @@
+tfc:
+  org: "devolksbank-ep"
+  token_env: "TFC_TOKEN"
+  hostname: "app.terraform.io"
+
+terraform_mcp:
+  url: "http://localhost:8080/mcp"
+  start: "docker"  # docker or "uvx"
+
+aws_mcp:
+  url: "http://localhost:8081/mcp"
+  start: "uvx"  # uvx
+
+git:
+  default_branch: "main"
+
+llm:
+  model: "azure/gpt-4o"
+  api_key_env: "LITELLM_API_KEY"
+  api_base: "https://litellm.sbp.ai"
+  temperature: 0.3

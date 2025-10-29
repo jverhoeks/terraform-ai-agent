@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  mcp:
+    image: hashicorp/terraform-mcp-server:0.3.0
+    ports:
+      - "8080:8080"
+    environment:
+      - TFE_TOKEN=${TFC_TOKEN}
+      - TRANSPORT_MODE=streamable-http
+    restart: unless-stopped

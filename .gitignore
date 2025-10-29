@@ -1,0 +1,41 @@
+.env 
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
+# macOS specific files
+.DS_Store
+# Logs
+logs/
+*.log
+# Terraform files
+*.tfstate
+*.tfstate.backup
+.terraform/
+# Python virtual environment
+env/
+venv/
+ENV/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Coverage reports
+htmlcov/
+.coverage
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+# mypy
+.mypy_cache/
+.dmypy.json
+# Pyre type checker
+.pyre/
+# Pytest cache
+.pytest_cache/
+
+.ruff_cache/
