@@ -36,6 +36,7 @@ uv run -m tfagent.cli run
 
 
 # test example
-uv run -m tfagent.cli run \     
+uv run python -m tfagent.cli \     
   --request "Create a secure S3 bucket in prod with versioning and KMS" \
   --repo https://github.com/myorg/infra.git
+
