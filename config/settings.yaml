@@ -15,7 +15,7 @@ git:
   default_branch: "main"
 
 llm:
-  model: "azure/gpt-4o"
-  api_key_env: "LITELLM_API_KEY"
+  model: "openai/azure/gpt-5"
+  api_key_env: "OPENAI_API_KEY"
   api_base: "https://litellm.sbp.ai"
   temperature: 0.3
